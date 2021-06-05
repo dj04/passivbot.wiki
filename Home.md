@@ -8,7 +8,7 @@ Passivbot_futuresは、さまざまな暗号通貨のレバレッジ付き先物
 ## ページ
 ホーム - 概要｜ページ
 
-[概要 - PassivBot Futuresの基本的な概要](https://github.com/dj04/passivbot/wiki/Overview)
+[概要 - PassivBot Futuresの基本的な概要](github.com/dj04/passivbot/wiki/Overview)
 
 バージョン - バージョニング構文と使用するバージョン
 
