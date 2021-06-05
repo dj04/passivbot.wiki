@@ -1,5 +1,9 @@
 以下は、**フォーク元にあるwikiの一部を日本語訳**したものです。
 
+# PassivBot Futures ドキュメント
+
+***
+
 ## 概要
 Passivbot_futuresは、さまざまな暗号通貨のレバレッジ付き先物取引を自動的に行うPython 3スクリプトです。現在、PassivBotはBinance.comとBybit.comに統合されています。PassivBotは完全にオープンソースであり、どのような方法でも変更、コピー、再配布が可能です。
 
